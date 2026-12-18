@@ -21,9 +21,9 @@ Here are some ideas to get you started:
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=j3in" alt="j3in" /></a> </p>
 
-- 🔭 I’m currently working on **Tic Tac Toe using Java**
+- 🔭 I’m currently working on **GUI for Water Monitoring System**
 
-- 🌱 I’m currently learning **react ,javascript**
+- 🌱 I’m currently learning **PyQT5, Python**
 
 - 📫 How to reach me **jatinirkal729@gmail.com**
 
